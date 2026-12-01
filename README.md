@@ -94,6 +94,8 @@ English | [简体中文](README.zh-cn.md)
 ### Writing Tools
 - Zettlr：[ZETTLR: A MARKDOWN EDITOR FOR THE 21ST CENTURY](https://www.zettlr.com/) 
 
+- HumanPen：[Academic document rewriting, translation, citation formatting, and condensation (credit-based cloud service)](https://humanpen.net/)
+
 ### Bibliographic Management Tool
 - Zotero：[Zetero：Your personal research assistant](https://www.zotero.org/) 
 
