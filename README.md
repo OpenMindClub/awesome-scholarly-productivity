@@ -96,6 +96,7 @@ English | [简体中文](README.zh-cn.md)
 
 ### Bibliographic Management Tool
 - Zotero：[Zetero：Your personal research assistant](https://www.zotero.org/) 
+- Kinetix DOI to BibTeX & RIS Converter: [Kinetix DOI to BibTeX & RIS Converter](https://kinetix.software/tools/bibtex-ris-from-doi) - Free browser-only tool that converts DOIs into BibTeX and RIS records using Crossref metadata without sign-up.
 
 ## Contribute
 
