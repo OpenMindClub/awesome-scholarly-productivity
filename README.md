@@ -93,6 +93,7 @@ English | [简体中文](README.zh-cn.md)
 
 ### Writing Tools
 - Zettlr：[ZETTLR: A MARKDOWN EDITOR FOR THE 21ST CENTURY](https://www.zettlr.com/) 
+- [Perplexity to PDF](https://neocortexai.in/perplexity-to-pdf) - Privacy-first Chrome extension to export Perplexity AI research threads and citations to clean PDF or Markdown locally.
 
 ### Bibliographic Management Tool
 - Zotero：[Zetero：Your personal research assistant](https://www.zotero.org/) 
